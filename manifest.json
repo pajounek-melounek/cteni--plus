@@ -1,0 +1,26 @@
+{
+  "name": "Čtení+ – trénink čtení",
+  "short_name": "Čtení+",
+  "description": "Aplikace pro trénink čtení po mozkové příhodě: kartičky a informační bannery.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f7f3ea",
+  "theme_color": "#0f4c4c",
+  "lang": "cs",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
